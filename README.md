@@ -156,3 +156,4 @@ For questions, suggestions, or partnership inquiries, please reach out to our te
 ---
 
 *Building a safer digital world, one block at a time.* 🛡️
+<img width="1451" height="649" alt="image" src="https://github.com/user-attachments/assets/6a57df76-3924-4dd9-b378-df29abd59e30" />
